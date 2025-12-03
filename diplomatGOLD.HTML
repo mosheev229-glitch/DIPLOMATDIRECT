@@ -1,0 +1,2248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DIPLOMAT DIRECT | Premium Gold Bars at Exceptional Value</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💰</text></svg>">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        :root {
+            --primary-gold: #D4AF37;
+            --dark-gold: #B8860B;
+            --light-gold: #F5E8AA;
+            --rich-gold: #FFD700;
+            --deep-gold: #B7950B;
+            --dark-bg: #0F1419;
+            --light-bg: rgba(26, 32, 44, 0.95);
+            --card-bg: rgba(15, 20, 25, 0.88);
+            --text-light: #F7FAFC;
+            --text-gray: #E2E8F0;
+            --success: #38A169;
+            --tracking-blue: #3182CE;
+            --warning: #D69E2E;
+        }
+        
+        body {
+            background: linear-gradient(
+                135deg,
+                #1a0f00 0%,
+                #3d2c00 25%,
+                #6b4f00 50%,
+                #8a6c00 75%,
+                #b7950b 100%
+            );
+            color: var(--text-light);
+            line-height: 1.6;
+            min-height: 100vh;
+            position: relative;
+            overflow-x: hidden;
+        }
+        
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(212, 175, 55, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(255, 215, 0, 0.12) 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, rgba(183, 149, 11, 0.1) 0%, transparent 50%);
+            z-index: -1;
+        }
+        
+        /* Header - FIXED POSITION */
+        header {
+            background: linear-gradient(to bottom, rgba(15, 20, 25, 0.98), rgba(26, 32, 44, 0.96));
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 18px 0;
+            border-bottom: 3px solid var(--rich-gold);
+            backdrop-filter: blur(12px);
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.4);
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .logo-icon {
+            color: var(--rich-gold);
+            font-size: 2.5rem;
+            text-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+            animation: goldGlow 3s infinite alternate;
+        }
+        
+        @keyframes goldGlow {
+            0% { text-shadow: 0 0 15px rgba(255, 215, 0, 0.4); }
+            100% { text-shadow: 0 0 25px rgba(255, 215, 0, 0.7); }
+        }
+        
+        .logo-text {
+            font-size: 1.9rem;
+            font-weight: 800;
+            background: linear-gradient(to right, var(--rich-gold), var(--light-gold), var(--rich-gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+            letter-spacing: 0.5px;
+        }
+        
+        .tagline {
+            font-size: 0.9rem;
+            color: var(--light-gold);
+            margin-top: -2px;
+            font-weight: 500;
+            letter-spacing: 0.3px;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+        
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            font-size: 1.05rem;
+            padding: 8px 16px;
+            border-radius: 6px;
+            position: relative;
+        }
+        
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: var(--rich-gold);
+            transition: all 0.3s;
+            transform: translateX(-50%);
+        }
+        
+        nav a:hover {
+            color: var(--rich-gold);
+        }
+        
+        nav a:hover::after {
+            width: 80%;
+        }
+        
+        .header-buttons {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .tracking-btn {
+            background: linear-gradient(to right, var(--tracking-blue), #2C5282);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.95rem;
+        }
+        
+        .tracking-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 18px rgba(49, 130, 206, 0.4);
+        }
+        
+        .cta-button {
+            background: linear-gradient(to right, var(--rich-gold), var(--dark-gold));
+            color: var(--dark-bg);
+            padding: 12px 28px;
+            border-radius: 6px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.4);
+            color: var(--dark-bg);
+        }
+        
+        /* Main Content Padding for Fixed Header */
+        .main-content {
+            padding-top: 100px;
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding: 100px 0 80px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(
+                to bottom,
+                rgba(15, 20, 25, 0.75) 0%,
+                rgba(15, 20, 25, 0.5) 100%
+            );
+            z-index: -1;
+        }
+        
+        .hero h1 {
+            font-size: 3.6rem;
+            margin-bottom: 25px;
+            line-height: 1.2;
+            text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.6);
+            background: linear-gradient(to right, var(--text-light), var(--light-gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: fadeInUp 1s ease;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .highlight {
+            color: var(--rich-gold);
+            text-shadow: 0 0 25px rgba(255, 215, 0, 0.6);
+            position: relative;
+            display: inline-block;
+        }
+        
+        .highlight::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(to right, transparent, var(--rich-gold), transparent);
+            border-radius: 2px;
+        }
+        
+        .hero p {
+            font-size: 1.25rem;
+            max-width: 700px;
+            margin: 0 auto 40px;
+            color: var(--text-gray);
+            line-height: 1.8;
+            animation: fadeInUp 1s ease 0.2s both;
+        }
+        
+        .price-advantage {
+            display: inline-flex;
+            align-items: center;
+            background: linear-gradient(to right, rgba(212, 175, 55, 0.2), rgba(255, 215, 0, 0.15));
+            padding: 18px 35px;
+            border-radius: 12px;
+            border: 2px solid var(--rich-gold);
+            margin-bottom: 50px;
+            font-size: 1.25rem;
+            backdrop-filter: blur(12px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+            animation: fadeInUp 1s ease 0.4s both;
+        }
+        
+        .price-advantage i {
+            color: var(--rich-gold);
+            margin-right: 15px;
+            font-size: 1.8rem;
+        }
+        
+        /* About Section */
+        .about {
+            padding: 100px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 70px;
+            font-size: 2.7rem;
+            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+            background: linear-gradient(to right, var(--light-gold), var(--rich-gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            position: relative;
+            padding-bottom: 20px;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 150px;
+            height: 4px;
+            background: linear-gradient(to right, transparent, var(--rich-gold), transparent);
+            border-radius: 2px;
+        }
+        
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
+        
+        .about-text {
+            flex: 1;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 16px;
+            border: 1px solid rgba(255, 215, 0, 0.3);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+            backdrop-filter: blur(15px);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .about-text::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 215, 0, 0.05) 0%, transparent 70%);
+            z-index: 0;
+        }
+        
+        .about-text > * {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .about-text h3 {
+            font-size: 1.9rem;
+            margin-bottom: 30px;
+            color: var(--rich-gold);
+            text-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
+        }
+        
+        .about-text p {
+            margin-bottom: 25px;
+            color: var(--text-gray);
+            font-size: 1.12rem;
+            line-height: 1.8;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            margin-top: 40px;
+        }
+        
+        .feature {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            background: rgba(255, 255, 255, 0.06);
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.4s;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .feature::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.1), transparent);
+            transition: left 0.6s;
+        }
+        
+        .feature:hover::before {
+            left: 100%;
+        }
+        
+        .feature:hover {
+            background: rgba(212, 175, 55, 0.12);
+            transform: translateY(-8px) scale(1.02);
+            border-color: var(--rich-gold);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+        }
+        
+        .feature-icon {
+            color: var(--rich-gold);
+            font-size: 2rem;
+            flex-shrink: 0;
+            text-shadow: 0 0 12px rgba(255, 215, 0, 0.3);
+        }
+        
+        /* Package Tracking Section */
+        .tracking {
+            padding: 100px 0;
+            background: linear-gradient(
+                to bottom,
+                rgba(15, 20, 25, 0.92),
+                rgba(26, 32, 44, 0.96)
+            );
+            border-radius: 20px;
+            margin: 60px 0;
+            border: 2px solid var(--rich-gold);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .tracking::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 10% 20%, rgba(255, 215, 0, 0.12) 0%, transparent 50%),
+                radial-gradient(circle at 90% 80%, rgba(49, 130, 206, 0.12) 0%, transparent 50%);
+            z-index: 0;
+        }
+        
+        .tracking-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .tracking-box {
+            background: var(--card-bg);
+            border-radius: 16px;
+            padding: 45px;
+            margin-top: 40px;
+            border: 2px solid rgba(49, 130, 206, 0.3);
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+            backdrop-filter: blur(15px);
+        }
+        
+        .tracking-form {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        
+        .tracking-form input {
+            flex: 1;
+            padding: 18px 22px;
+            background: rgba(255, 255, 255, 0.08);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            color: var(--text-light);
+            font-size: 1.1rem;
+            transition: all 0.3s;
+        }
+        
+        .tracking-form input:focus {
+            outline: none;
+            border-color: var(--tracking-blue);
+            background: rgba(255, 255, 255, 0.12);
+            box-shadow: 0 0 0 4px rgba(49, 130, 206, 0.2);
+        }
+        
+        .tracking-form input::placeholder {
+            color: rgba(255, 255, 255, 0.6);
+        }
+        
+        .tracking-result {
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 12px;
+            padding: 35px;
+            margin-top: 35px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            display: none;
+        }
+        
+        .tracking-result.active {
+            display: block;
+            animation: fadeIn 0.6s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        /* Products Section */
+        .products {
+            padding: 100px 0;
+        }
+        
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+        
+        .product-card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: all 0.4s;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            backdrop-filter: blur(15px);
+            position: relative;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: cardAppear 0.8s ease forwards;
+        }
+        
+        .product-card:nth-child(1) { animation-delay: 0.1s; }
+        .product-card:nth-child(2) { animation-delay: 0.2s; }
+        .product-card:nth-child(3) { animation-delay: 0.3s; }
+        
+        @keyframes cardAppear {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .product-card:hover {
+            transform: translateY(-12px) scale(1.02);
+            box-shadow: 0 25px 50px rgba(212, 175, 55, 0.25);
+            border-color: var(--rich-gold);
+        }
+        
+        .product-image {
+            height: 240px;
+            background: linear-gradient(135deg, rgba(45, 55, 72, 0.8), rgba(183, 149, 11, 0.4));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--rich-gold);
+            font-size: 5.5rem;
+            text-shadow: 0 0 25px rgba(255, 215, 0, 0.4);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .product-image::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.1) 50%, transparent 70%);
+            transform: translateX(-100%);
+            transition: transform 0.8s;
+        }
+        
+        .product-card:hover .product-image::after {
+            transform: translateX(100%);
+        }
+        
+        .product-content {
+            padding: 30px;
+        }
+        
+        .product-content h3 {
+            font-size: 1.6rem;
+            margin-bottom: 12px;
+            color: var(--text-light);
+        }
+        
+        .product-weight {
+            color: var(--rich-gold);
+            font-weight: 700;
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            text-shadow: 0 0 12px rgba(255, 215, 0, 0.2);
+        }
+        
+        .product-price {
+            font-size: 2.3rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            color: var(--rich-gold);
+            text-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
+            position: relative;
+            display: inline-block;
+        }
+        
+        .product-price::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(to right, var(--rich-gold), transparent);
+            border-radius: 2px;
+        }
+        
+        .discount-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--rich-gold), var(--deep-gold));
+            color: var(--dark-bg);
+            padding: 8px 18px;
+            border-radius: 8px;
+            font-weight: 800;
+            margin-bottom: 15px;
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+            position: relative;
+            overflow: hidden;
+            letter-spacing: 0.5px;
+        }
+        
+        .discount-badge::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.2) 50%, transparent 70%);
+            animation: shine 3s infinite linear;
+        }
+        
+        @keyframes shine {
+            0% { transform: translateX(-100%) rotate(45deg); }
+            100% { transform: translateX(100%) rotate(45deg); }
+        }
+        
+        /* Checkout Modal */
+        .checkout-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.96);
+            z-index: 2000;
+            overflow-y: auto;
+            padding: 20px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .checkout-modal.active {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .checkout-content {
+            background: var(--card-bg);
+            border-radius: 18px;
+            width: 100%;
+            max-width: 900px;
+            max-height: 90vh;
+            overflow-y: auto;
+            border: 3px solid var(--rich-gold);
+            position: relative;
+            backdrop-filter: blur(25px);
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6);
+            animation: modalAppear 0.5s ease;
+        }
+        
+        @keyframes modalAppear {
+            from {
+                opacity: 0;
+                transform: scale(0.9) translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1) translateY(0);
+            }
+        }
+        
+        /* Success Modal */
+        .success-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.97);
+            z-index: 3000;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            backdrop-filter: blur(15px);
+        }
+        
+        .success-modal.active {
+            display: flex;
+            animation: modalAppear 0.5s ease;
+        }
+        
+        .success-content {
+            background: var(--card-bg);
+            border-radius: 18px;
+            padding: 60px;
+            max-width: 550px;
+            width: 100%;
+            text-align: center;
+            border: 3px solid var(--rich-gold);
+            backdrop-filter: blur(25px);
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6);
+        }
+        
+        .success-icon {
+            font-size: 6rem;
+            color: var(--success);
+            margin-bottom: 30px;
+            text-shadow: 0 0 25px rgba(56, 161, 105, 0.6);
+            animation: bounce 1s ease infinite alternate;
+        }
+        
+        @keyframes bounce {
+            from { transform: translateY(0) scale(1); }
+            to { transform: translateY(-20px) scale(1.1); }
+        }
+        
+        .success-content h3 {
+            font-size: 2.5rem;
+            margin-bottom: 25px;
+            color: var(--rich-gold);
+            text-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+        }
+        
+        .tracking-number {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 18px;
+            border-radius: 10px;
+            margin: 25px 0;
+            font-family: 'Courier New', monospace;
+            font-size: 1.5rem;
+            color: var(--rich-gold);
+            border: 2px solid rgba(255, 215, 0, 0.3);
+            letter-spacing: 1px;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(255, 215, 0, 0.3); }
+            50% { box-shadow: 0 0 0 10px rgba(255, 215, 0, 0); }
+        }
+        
+        /* Footer */
+        footer {
+            background: linear-gradient(to top, rgba(10, 14, 20, 0.98), rgba(15, 20, 25, 0.96));
+            padding: 80px 0 40px;
+            border-top: 3px solid var(--rich-gold);
+            margin-top: 100px;
+            backdrop-filter: blur(25px);
+            position: relative;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 60px;
+            margin-bottom: 50px;
+        }
+        
+        .footer-column h3 {
+            color: var(--rich-gold);
+            margin-bottom: 30px;
+            font-size: 1.5rem;
+            text-shadow: 0 0 12px rgba(255, 215, 0, 0.25);
+            position: relative;
+            padding-bottom: 15px;
+        }
+        
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: var(--rich-gold);
+            border-radius: 2px;
+        }
+        
+        .contact-email {
+            display: inline-flex;
+            align-items: center;
+            background: linear-gradient(to right, rgba(212, 175, 55, 0.2), rgba(255, 215, 0, 0.15));
+            padding: 16px 28px;
+            border-radius: 10px;
+            margin-top: 20px;
+            border: 2px solid var(--rich-gold);
+            cursor: pointer;
+            transition: all 0.4s;
+            font-weight: 600;
+        }
+        
+        .contact-email:hover {
+            background: linear-gradient(to right, rgba(212, 175, 55, 0.3), rgba(255, 215, 0, 0.25));
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(212, 175, 55, 0.3);
+        }
+        
+        /* Loading Animation */
+        .loading {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 4000;
+            align-items: center;
+            justify-content: center;
+            backdrop-filter: blur(10px);
+        }
+        
+        .loading.active {
+            display: flex;
+        }
+        
+        .loading-spinner {
+            width: 80px;
+            height: 80px;
+            border: 6px solid rgba(212, 175, 55, 0.3);
+            border-top: 6px solid var(--rich-gold);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        /* Scroll to Top Button */
+        .scroll-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--rich-gold), var(--dark-gold));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--dark-bg);
+            font-size: 1.5rem;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+            transition: all 0.4s;
+            z-index: 999;
+            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.4);
+        }
+        
+        .scroll-top.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        
+        .scroll-top:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(212, 175, 55, 0.5);
+        }
+        
+        /* Toast Notification */
+        .toast {
+            position: fixed;
+            top: 100px;
+            right: 30px;
+            padding: 20px 25px;
+            background: linear-gradient(135deg, var(--success), #2F855A);
+            color: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            z-index: 5000;
+            transform: translateX(100%);
+            opacity: 0;
+            transition: all 0.5s ease;
+            max-width: 350px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .toast.show {
+            transform: translateX(0);
+            opacity: 1;
+        }
+        
+        .toast.error {
+            background: linear-gradient(135deg, #E53E3E, #C53030);
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .about-content {
+                flex-direction: column;
+                gap: 40px;
+            }
+            
+            .hero h1 {
+                font-size: 3rem;
+            }
+            
+            .header-content {
+                flex-direction: column;
+                gap: 20px;
+                padding: 15px 0;
+            }
+            
+            nav ul {
+                gap: 15px;
+                flex-wrap: wrap;
+            }
+            
+            .header-buttons {
+                flex-direction: column;
+                width: 100%;
+            }
+            
+            .tracking-form {
+                flex-direction: column;
+            }
+            
+            .tracking-form button {
+                width: 100%;
+            }
+            
+            .features {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero p {
+                font-size: 1.15rem;
+            }
+            
+            .section-title {
+                font-size: 2.2rem;
+            }
+            
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .checkout-body {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .order-summary {
+                border-right: none;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+                padding-right: 0;
+                padding-bottom: 30px;
+            }
+            
+            .payment-methods {
+                padding-left: 0;
+            }
+            
+            .success-content {
+                padding: 40px;
+            }
+            
+            .toast {
+                left: 20px;
+                right: 20px;
+                max-width: none;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .price-advantage {
+                padding: 15px;
+                font-size: 1.1rem;
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .about-text {
+                padding: 25px;
+            }
+            
+            .tracking-box {
+                padding: 25px;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            
+            .scroll-top {
+                bottom: 20px;
+                right: 20px;
+                width: 45px;
+                height: 45px;
+                font-size: 1.3rem;
+            }
+        }
+        
+        /* Print Styles */
+        @media print {
+            .checkout-modal,
+            .success-modal,
+            .scroll-top,
+            .tracking-btn,
+            .cta-button,
+            nav {
+                display: none !important;
+            }
+            
+            body {
+                background: white !important;
+                color: black !important;
+            }
+            
+            .container {
+                max-width: 100% !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Overlay -->
+    <div class="loading" id="loading">
+        <div class="loading-spinner"></div>
+    </div>
+    
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+    
+    <!-- Scroll to Top Button -->
+    <div class="scroll-top" id="scrollTop">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+    
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <div>
+                        <div class="logo-text">DIPLOMAT DIRECT</div>
+                        <div class="tagline">Diplomatic Excellence in Gold Trading</div>
+                    </div>
+                </div>
+                
+                <nav>
+                    <ul>
+                        <li><a href="#about">Why Us</a></li>
+                        <li><a href="#products">Gold Bars</a></li>
+                        <li><a href="#tracking">Track Package</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header-buttons">
+                    <a href="#tracking" class="tracking-btn">
+                        <i class="fas fa-shipping-fast"></i>
+                        Track Order
+                    </a>
+                    <a href="#products" class="cta-button">BUY GOLD</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="container">
+                <h1>Premium Gold Bars at <span class="highlight">Diplomatic Prices</span></h1>
+                <p>Experience diplomatic-level service with premium 24K investment-grade gold bars at prices 3-7% below market average. Guaranteed authenticity with worldwide DHL air delivery.</p>
+                
+                <div class="price-advantage">
+                    <i class="fas fa-tag"></i>
+                    <span>Average savings of 5.2% compared to traditional dealers</span>
+                </div>
+                
+                <a href="#products" class="cta-button">EXPLORE GOLD BARS <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container">
+                <h2 class="section-title">The <span>Diplomat Direct</span> Advantage</h2>
+                
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Diplomatic Excellence in Gold Trading</h3>
+                        <p>Diplomat Direct represents a new standard in precious metals trading. We combine diplomatic-level service with direct access to LBMA-certified refineries, eliminating unnecessary intermediaries and their associated markups.</p>
+                        
+                        <p>Our exclusive partnerships allow us to offer premium investment-grade gold bars at near-wholesale prices, delivering exceptional value to our discerning clients worldwide.</p>
+                        
+                        <p>Every gold bar is professionally assayed, comes with full certification, and is delivered via premium DHL air service for maximum security and speed.</p>
+                        
+                        <div class="features">
+                            <div class="feature">
+                                <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                                <div>
+                                    <h4>LBMA Certified</h4>
+                                    <p>All bars from accredited international refiners</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature">
+                                <div class="feature-icon"><i class="fas fa-plane"></i></div>
+                                <div>
+                                    <h4>Global DHL Air Delivery</h4>
+                                    <p>Secure air delivery to any destination worldwide</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature">
+                                <div class="feature-icon"><i class="fas fa-lock"></i></div>
+                                <div>
+                                    <h4>Secure Storage</h4>
+                                    <p>Optional high-security vault storage available</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature">
+                                <div class="feature-icon"><i class="fas fa-percentage"></i></div>
+                                <div>
+                                    <h4>Diplomatic Pricing</h4>
+                                    <p>3-7% lower premiums than traditional dealers</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-image">
+                        <div style="height: 100%; background: linear-gradient(135deg, rgba(45, 55, 72, 0.7), rgba(183, 149, 11, 0.5)); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: var(--rich-gold); font-size: 8rem; box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);">
+                            <i class="fas fa-coins"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Package Tracking Section -->
+        <section class="tracking" id="tracking">
+            <div class="container">
+                <h2 class="section-title">Track Your <span>Package</span></h2>
+                
+                <div class="tracking-content">
+                    <div class="tracking-box">
+                        <h3 style="color: var(--tracking-blue); margin-bottom: 30px; font-size: 1.8rem;">
+                            <i class="fas fa-shipping-fast"></i> DHL Air Delivery Tracking
+                        </h3>
+                        
+                        <div class="tracking-form">
+                            <input type="text" id="tracking-number" placeholder="Enter your tracking number (e.g., DD-123456789)" maxlength="50">
+                            <button class="cta-button" id="track-btn" style="padding: 16px 30px;">
+                                <i class="fas fa-search"></i> Track Package
+                            </button>
+                        </div>
+                        
+                        <p style="color: var(--text-gray); margin-bottom: 20px; font-size: 1.1rem;">
+                            Enter the tracking number provided in your confirmation email to check the status of your DHL air delivery.
+                        </p>
+                        
+                        <div class="tracking-result" id="tracking-result">
+                            <div style="margin-bottom: 30px;">
+                                <h4 style="color: var(--tracking-blue); font-size: 1.5rem; margin-bottom: 10px;">
+                                    <i class="fas fa-box"></i> Package Status
+                                </h4>
+                                <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                                    <div style="padding: 10px 20px; background: var(--tracking-blue); color: white; border-radius: 6px; font-weight: 600; font-size: 1.2rem;" id="status-badge">
+                                        IN TRANSIT
+                                    </div>
+                                    <div style="color: var(--text-gray);" id="status-details">
+                                        Estimated delivery: <strong id="delivery-date">December 15, 2023</strong>
+                                    </div>
+                                </div>
+                                <div style="color: var(--text-gray); background: rgba(255, 255, 255, 0.05); padding: 15px; border-radius: 8px; border-left: 4px solid var(--tracking-blue);">
+                                    <strong>Current Location:</strong> <span id="current-location">Frankfurt, Germany</span><br>
+                                    <strong>Destination:</strong> <span id="destination">New York, USA</span><br>
+                                    <strong>Last Update:</strong> <span id="last-update">Today, 14:30 GMT</span>
+                                </div>
+                            </div>
+                            
+                            <div class="tracking-steps" id="tracking-steps">
+                                <!-- Tracking steps will be added by JavaScript -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="products" id="products">
+            <div class="container">
+                <h2 class="section-title">Our <span>Gold Bar</span> Collection</h2>
+                <p style="text-align: center; max-width: 700px; margin: 0 auto 30px; color: var(--text-gray); font-size: 1.1rem;">All bars are 99.99% pure (24K) gold with full assay certificates and tamper-evident packaging.</p>
+                
+                <div class="product-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <i class="fas fa-cube"></i>
+                        </div>
+                        <div class="product-content">
+                            <div class="discount-badge">SAVE 4.5%</div>
+                            <h3>PAMP Suisse Fortuna</h3>
+                            <div class="product-weight">1 oz (31.1g) Gold Bar</div>
+                            <div class="product-price">$2,047.50</div>
+                            <p style="color: var(--text-gray); margin-bottom: 20px;">Market price: $2,145.00 • You save: $97.50</p>
+                            <button class="cta-button buy-now-btn" data-product="PAMP Suisse Fortuna" data-weight="1 oz (31.1g) Gold Bar" data-price="2047.50">
+                                <i class="fas fa-shopping-cart"></i> BUY NOW
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <i class="fas fa-cube"></i>
+                        </div>
+                        <div class="product-content">
+                            <div class="discount-badge">SAVE 6.2%</div>
+                            <h3>Valcambi CombiBar</h3>
+                            <div class="product-weight">100g Gold Bar</div>
+                            <div class="product-price">$6,582.30</div>
+                            <p style="color: var(--text-gray); margin-bottom: 20px;">Market price: $7,015.00 • You save: $432.70</p>
+                            <button class="cta-button buy-now-btn" data-product="Valcambi CombiBar" data-weight="100g Gold Bar" data-price="6582.30">
+                                <i class="fas fa-shopping-cart"></i> BUY NOW
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <i class="fas fa-cube"></i>
+                        </div>
+                        <div class="product-content">
+                            <div class="discount-badge">SAVE 5.8%</div>
+                            <h3>Credit Suisse</h3>
+                            <div class="product-weight">10 oz Gold Bar</div>
+                            <div class="product-price">$20,295.00</div>
+                            <p style="color: var(--text-gray); margin-bottom: 20px;">Market price: $21,550.00 • You save: $1,255.00</p>
+                            <button class="cta-button buy-now-btn" data-product="Credit Suisse" data-weight="10 oz Gold Bar" data-price="20295.00">
+                                <i class="fas fa-shopping-cart"></i> BUY NOW
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <p style="text-align: center; margin-top: 40px; color: var(--text-gray); font-size: 0.95rem;">
+                    <i class="fas fa-sync-alt"></i> Prices updated live based on current spot gold price of $2,145.00/oz
+                </p>
+            </div>
+        </section>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="checkout-modal" id="checkoutModal">
+        <div class="checkout-content">
+            <div class="checkout-header">
+                <h2><i class="fas fa-lock"></i> Secure Checkout</h2>
+                <button class="close-modal" id="closeCheckout">&times;</button>
+            </div>
+            
+            <div class="checkout-body">
+                <!-- Order Summary -->
+                <div class="order-summary">
+                    <h3><i class="fas fa-receipt"></i> Order Summary</h3>
+                    
+                    <div class="checkout-product">
+                        <div class="checkout-product-icon">
+                            <i class="fas fa-cube"></i>
+                        </div>
+                        <div class="checkout-product-details">
+                            <h4 id="checkout-product-name">PAMP Suisse Fortuna</h4>
+                            <div id="checkout-product-weight">1 oz (31.1g) Gold Bar</div>
+                            <div class="checkout-price" id="checkout-product-price">$2,047.50</div>
+                        </div>
+                    </div>
+                    
+                    <div class="summary-total">
+                        <div class="summary-row">
+                            <span>Product Price</span>
+                            <span id="summary-subtotal">$2,047.50</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Shipping (DHL Air)</span>
+                            <span id="summary-shipping">$49.99</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Insurance</span>
+                            <span id="summary-insurance">$29.99</span>
+                        </div>
+                        <div class="summary-row total-row">
+                            <span>Total Amount</span>
+                            <span id="summary-total">$2,127.48</span>
+                        </div>
+                    </div>
+                    
+                    <div class="dhl-delivery">
+                        <i class="fas fa-plane"></i>
+                        <div>
+                            <strong>DHL Air Delivery</strong>
+                            <p>Fast, secure air delivery to your location within 3-5 business days. Fully insured and trackable.</p>
+                            <p style="margin-top: 10px; font-size: 0.95rem;">
+                                <i class="fas fa-info-circle"></i> You will receive a tracking number by email after purchase.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Payment Methods -->
+                <div class="payment-methods">
+                    <h3><i class="fas fa-credit-card"></i> Payment Method</h3>
+                    
+                    <div class="payment-tabs">
+                        <button class="payment-tab active" data-tab="credit-card">
+                            <i class="far fa-credit-card"></i>
+                            Credit Card
+                        </button>
+                        <button class="payment-tab" data-tab="bank-transfer">
+                            <i class="fas fa-university"></i>
+                            Bank Transfer
+                        </button>
+                        <button class="payment-tab" data-tab="crypto">
+                            <i class="fab fa-bitcoin"></i>
+                            Cryptocurrency
+                        </button>
+                    </div>
+                    
+                    <!-- Credit Card Form -->
+                    <form id="credit-card-form" class="payment-form active">
+                        <div class="form-group">
+                            <label for="card-number"><i class="far fa-credit-card"></i> Card Number</label>
+                            <input type="text" id="card-number" placeholder="1234 5678 9012 3456" maxlength="19" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="expiry-date"><i class="far fa-calendar-alt"></i> Expiry Date</label>
+                                <input type="text" id="expiry-date" placeholder="MM/YY" maxlength="5" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="cvv"><i class="fas fa-lock"></i> CVV</label>
+                                <input type="password" id="cvv" placeholder="123" maxlength="4" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="card-name"><i class="far fa-user"></i> Name on Card</label>
+                            <input type="text" id="card-name" placeholder="John Smith" required>
+                        </div>
+                        
+                        <div style="background: rgba(56, 161, 105, 0.1); padding: 15px; border-radius: 8px; margin: 20px 0; border-left: 4px solid var(--success);">
+                            <p style="color: var(--text-gray); font-size: 0.95rem; margin: 0;">
+                                <i class="fas fa-shield-alt"></i> Your payment is secured with 256-bit SSL encryption. We never store your card details.
+                            </p>
+                        </div>
+                        
+                        <button type="submit" class="checkout-submit" id="credit-card-submit">
+                            <i class="fas fa-lock"></i>
+                            Pay Now - $<span id="credit-card-amount">2,127.48</span>
+                        </button>
+                    </form>
+                    
+                    <!-- Bank Transfer Form -->
+                    <div id="bank-transfer-form" class="payment-form">
+                        <p style="color: var(--text-gray); margin-bottom: 25px;">
+                            <i class="fas fa-info-circle"></i> Make a bank transfer to the account details below. Your order will be processed once we receive your payment.
+                        </p>
+                        
+                        <div class="bank-details">
+                            <h4><i class="fas fa-university"></i> Bank Transfer Details</h4>
+                            
+                            <div class="bank-info">
+                                <strong>Bank Name</strong>
+                                <span>Global Commerce Bank</span>
+                            </div>
+                            
+                            <div class="bank-info">
+                                <strong>Account Name</strong>
+                                <span>Diplomat Direct Trading Ltd.</span>
+                            </div>
+                            
+                            <div class="bank-info">
+                                <strong>Account Number</strong>
+                                <span>8805774301</span>
+                                <button class="copy-btn" data-copy="8805774301">
+                                    <i class="far fa-copy"></i> Copy
+                                </button>
+                            </div>
+                            
+                            <div class="bank-info">
+                                <strong>SWIFT/BIC Code</strong>
+                                <span>GCBIUS33XXX</span>
+                                <button class="copy-btn" data-copy="GCBIUS33XXX">
+                                    <i class="far fa-copy"></i> Copy
+                                </button>
+                            </div>
+                            
+                            <div class="bank-info">
+                                <strong>Reference/Note</strong>
+                                <span id="transfer-reference">DD-ORD-983245</span>
+                                <button class="copy-btn" data-copy="DD-ORD-983245">
+                                    <i class="far fa-copy"></i> Copy
+                                </button>
+                            </div>
+                            
+                            <div class="bank-info">
+                                <strong>Amount to Transfer</strong>
+                                <span id="transfer-amount">$2,127.48 USD</span>
+                                <button class="copy-btn" data-copy="2127.48">
+                                    <i class="far fa-copy"></i> Copy
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <p style="color: var(--text-gray); margin-top: 25px; font-size: 0.95rem;">
+                            <i class="fas fa-clock"></i> Please allow 1-3 business days for bank transfers to process.
+                        </p>
+                        
+                        <button type="button" class="checkout-submit" id="bank-transfer-submit">
+                            <i class="fas fa-check-circle"></i>
+                            I've Made the Transfer
+                        </button>
+                    </div>
+                    
+                    <!-- Cryptocurrency Form -->
+                    <div id="crypto-form" class="payment-form">
+                        <p style="color: var(--text-gray); margin-bottom: 25px;">
+                            <i class="fas fa-info-circle"></i> Select your preferred cryptocurrency and send the exact amount to the wallet address provided.
+                        </p>
+                        
+                        <div class="crypto-options">
+                            <div class="crypto-option active" data-crypto="bitcoin">
+                                <div class="crypto-icon bitcoin">
+                                    <i class="fab fa-bitcoin"></i>
+                                </div>
+                                <div>Bitcoin (BTC)</div>
+                            </div>
+                            
+                            <div class="crypto-option" data-crypto="ethereum">
+                                <div class="crypto-icon ethereum">
+                                    <i class="fab fa-ethereum"></i>
+                                </div>
+                                <div>Ethereum (ETH)</div>
+                            </div>
+                            
+                            <div class="crypto-option" data-crypto="usdt">
+                                <div class="crypto-icon usdt">
+                                    <i class="fas fa-coins"></i>
+                                </div>
+                                <div>USDT (ERC-20)</div>
+                            </div>
+                            
+                            <div class="crypto-option" data-crypto="usdc">
+                                <div class="crypto-icon usdc">
+                                    <i class="fas fa-coins"></i>
+                                </div>
+                                <div>USDC</div>
+                            </div>
+                        </div>
+                        
+                        <div class="bank-details" id="crypto-details">
+                            <h4 id="crypto-title"><i class="fab fa-bitcoin"></i> Bitcoin (BTC) Payment</h4>
+                            
+                            <div class="qr-code-section">
+                                <div class="qr-code">
+                                    <i class="fab fa-bitcoin"></i>
+                                </div>
+                                <p>Scan QR code for quick payment</p>
+                            </div>
+                            
+                            <div class="bank-info">
+                                <strong>Wallet Address</strong>
+                                <span id="crypto-address">bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh</span>
+                                <button class="copy-btn" data-copy="bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh">
+                                    <i class="far fa-copy"></i> Copy Address
+                                </button>
+                            </div>
+                            
+                            <div class="bank-info">
+                                <strong>Amount to Send</strong>
+                                <span id="crypto-amount">0.0472 BTC</span>
+                                <button class="copy-btn" id="copy-crypto-amount">
+                                    <i class="far fa-copy"></i> Copy Amount
+                                </button>
+                            </div>
+                            
+                            <div class="bank-info">
+                                <strong>Payment Deadline</strong>
+                                <span id="crypto-deadline">24 hours from now</span>
+                            </div>
+                            
+                            <div class="bank-info">
+                                <strong>Network</strong>
+                                <span id="crypto-network">Bitcoin Network</span>
+                            </div>
+                        </div>
+                        
+                        <p style="color: var(--warning); margin-top: 25px; font-size: 0.95rem; background: rgba(214, 158, 46, 0.1); padding: 15px; border-radius: 8px; border-left: 4px solid var(--warning);">
+                            <i class="fas fa-exclamation-triangle"></i> Send only the exact amount to the address above. Sending less will delay your order, sending more will not be refunded.
+                        </p>
+                        
+                        <button type="button" class="checkout-submit" id="crypto-submit">
+                            <i class="fas fa-check-circle"></i>
+                            I've Sent the Payment
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Success Modal -->
+    <div class="success-modal" id="successModal">
+        <div class="success-content">
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3>Order Confirmed!</h3>
+            <p id="success-message">Your gold bar purchase has been successfully processed. You will receive a confirmation email shortly with tracking information for your DHL air delivery.</p>
+            
+            <div class="tracking-number" id="generated-tracking">
+                DD-789456123-GL
+            </div>
+            
+            <p><strong>Order ID: <span id="success-order-id">DD-ORD-983245</span></strong></p>
+            <p style="color: var(--tracking-blue); margin-top: 20px; background: rgba(49, 130, 206, 0.1); padding: 15px; border-radius: 8px; border-left: 4px solid var(--tracking-blue);">
+                <i class="fas fa-info-circle"></i> Use the tracking number above to track your package in the tracking section.
+            </p>
+            <button class="cta-button" id="success-continue" style="margin-top: 30px;">
+                <i class="fas fa-home"></i> Return to Home
+            </button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>DIPLOMAT DIRECT</h3>
+                    <p style="color: var(--text-gray); line-height: 1.8;">Diplomatic excellence in gold trading. Premium gold bars at exceptional value with guaranteed authenticity and worldwide DHL air delivery.</p>
+                    <div class="contact-email" id="email-contact">
+                        <i class="fas fa-envelope" style="color: var(--rich-gold); margin-right: 10px;"></i>
+                        <span>diplomat041@gmail.com</span>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Diplomatic Services</h3>
+                    <a href="#about"><i class="fas fa-chevron-right"></i> The Diplomat Advantage</a>
+                    <a href="#products"><i class="fas fa-chevron-right"></i> Gold Bar Collection</a>
+                    <a href="#tracking"><i class="fas fa-chevron-right"></i> Track Your Package</a>
+                    <a href="#"><i class="fas fa-chevron-right"></i> Global Shipping</a>
+                    <a href="#"><i class="fas fa-chevron-right"></i> Storage Solutions</a>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Payment Methods</h3>
+                    <a href="#"><i class="fas fa-chevron-right"></i> Credit/Debit Cards</a>
+                    <a href="#"><i class="fas fa-chevron-right"></i> Bank Transfers</a>
+                    <a href="#"><i class="fas fa-chevron-right"></i> Cryptocurrency</a>
+                    <a href="#"><i class="fas fa-chevron-right"></i> Payment Security</a>
+                    <a href="#"><i class="fas fa-chevron-right"></i> Refund Policy</a>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Market Insights</h3>
+                    <p style="color: var(--text-gray);">Subscribe for diplomatic briefings on gold markets and exclusive offers.</p>
+                    <div style="margin-top: 25px;">
+                        <input type="email" placeholder="Your email address" id="newsletter-email" style="padding: 15px; width: 100%; background: rgba(255, 255, 255, 0.08); border: 2px solid rgba(212, 175, 55, 0.3); color: white; border-radius: 8px; margin-bottom: 12px; font-size: 1rem;">
+                        <button class="cta-button" style="width: 100%; padding: 15px;">
+                            <i class="fas fa-paper-plane"></i> SUBSCRIBE
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Diplomat Direct. All rights reserved. Gold is a commodity and its price fluctuates. Past performance is not indicative of future results.</p>
+                <p style="margin-top: 15px; font-size: 0.85rem; color: rgba(255, 255, 255, 0.6);">
+                    <i class="fas fa-shield-alt"></i> Diplomat Direct is a registered precious metals dealer. All gold bars are LBMA-certified and 99.99% pure. Delivery via DHL Air Service.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // FINAL ADJUSTMENTS - Complete Implementation
+        document.addEventListener('DOMContentLoaded', function() {
+            // ==================== CONFIGURATION ====================
+            const CONFIG = {
+                COMPANY_NAME: "Diplomat Direct",
+                EMAIL: "diplomat041@gmail.com",
+                BITCOIN_ADDRESS: "YOUR_BITCOIN_ADDRESS_HERE", // REPLACE WITH YOUR ADDRESS
+                BANK_ACCOUNT: "8805774301",
+                SWIFT_CODE: "GCBIUS33XXX",
+                DHL_CONTACT: "1-800-225-5345"
+            };
+            
+            // ==================== INITIALIZE COMPONENTS ====================
+            initializeScrollTop();
+            initializeSmoothScroll();
+            initializeLoading();
+            initializeToast();
+            initializeBuyButtons();
+            initializeCheckout();
+            initializeTracking();
+            initializeNewsletter();
+            initializeCopyButtons();
+            
+            // ==================== SCROLL TO TOP ====================
+            function initializeScrollTop() {
+                const scrollTopBtn = document.getElementById('scrollTop');
+                
+                window.addEventListener('scroll', function() {
+                    if (window.pageYOffset > 300) {
+                        scrollTopBtn.classList.add('visible');
+                    } else {
+                        scrollTopBtn.classList.remove('visible');
+                    }
+                });
+                
+                scrollTopBtn.addEventListener('click', function() {
+                    window.scrollTo({
+                        top: 0,
+                        behavior: 'smooth'
+                    });
+                });
+            }
+            
+            // ==================== SMOOTH SCROLL ====================
+            function initializeSmoothScroll() {
+                document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                    anchor.addEventListener('click', function(e) {
+                        const targetId = this.getAttribute('href');
+                        if (targetId === '#') return;
+                        
+                        const targetElement = document.querySelector(targetId);
+                        if (targetElement) {
+                            e.preventDefault();
+                            const headerHeight = document.querySelector('header').offsetHeight;
+                            const targetPosition = targetElement.offsetTop - headerHeight - 20;
+                            
+                            window.scrollTo({
+                                top: targetPosition,
+                                behavior: 'smooth'
+                            });
+                            
+                            // Close mobile menu if open
+                            if (window.innerWidth <= 992) {
+                                // Add mobile menu logic if needed
+                            }
+                        }
+                    });
+                });
+            }
+            
+            // ==================== LOADING OVERLAY ====================
+            function initializeLoading() {
+                const loading = document.getElementById('loading');
+                
+                window.showLoading = function() {
+                    loading.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                };
+                
+                window.hideLoading = function() {
+                    loading.classList.remove('active');
+                    document.body.style.overflow = 'auto';
+                };
+                
+                // Hide loading after page load
+                window.addEventListener('load', function() {
+                    setTimeout(hideLoading, 500);
+                });
+            }
+            
+            // ==================== TOAST NOTIFICATIONS ====================
+            function initializeToast() {
+                const toast = document.getElementById('toast');
+                
+                window.showToast = function(message, type = 'success', duration = 5000) {
+                    toast.textContent = message;
+                    toast.className = 'toast';
+                    toast.classList.add(type);
+                    
+                    // Show toast
+                    setTimeout(() => {
+                        toast.classList.add('show');
+                    }, 10);
+                    
+                    // Hide toast after duration
+                    setTimeout(() => {
+                        toast.classList.remove('show');
+                    }, duration);
+                    
+                    // Click to dismiss
+                    toast.addEventListener('click', function() {
+                        toast.classList.remove('show');
+                    });
+                };
+            }
+            
+            // ==================== BUY BUTTONS ====================
+            function initializeBuyButtons() {
+                const buyButtons = document.querySelectorAll('.buy-now-btn');
+                const checkoutModal = document.getElementById('checkoutModal');
+                const closeCheckout = document.getElementById('closeCheckout');
+                
+                buyButtons.forEach(button => {
+                    button.addEventListener('click', function() {
+                        const product = this.getAttribute('data-product');
+                        const weight = this.getAttribute('data-weight');
+                        const price = parseFloat(this.getAttribute('data-price'));
+                        
+                        // Update checkout details
+                        updateCheckoutDetails(product, weight, price);
+                        
+                        // Show checkout modal
+                        checkoutModal.classList.add('active');
+                        document.body.style.overflow = 'hidden';
+                        
+                        // Show toast
+                        showToast('Checkout opened successfully', 'success');
+                    });
+                });
+                
+                // Close checkout modal
+                closeCheckout.addEventListener('click', function() {
+                    checkoutModal.classList.remove('active');
+                    document.body.style.overflow = 'auto';
+                });
+                
+                // Close on outside click
+                checkoutModal.addEventListener('click', function(e) {
+                    if (e.target === checkoutModal) {
+                        checkoutModal.classList.remove('active');
+                        document.body.style.overflow = 'auto';
+                    }
+                });
+            }
+            
+            // ==================== CHECKOUT FUNCTIONALITY ====================
+            function initializeCheckout() {
+                const checkoutModal = document.getElementById('checkoutModal');
+                const successModal = document.getElementById('successModal');
+                const successContinue = document.getElementById('success-continue');
+                const creditCardForm = document.getElementById('credit-card-form');
+                const bankTransferBtn = document.getElementById('bank-transfer-submit');
+                const cryptoSubmitBtn = document.getElementById('crypto-submit');
+                
+                // Payment tab switching
+                const paymentTabs = document.querySelectorAll('.payment-tab');
+                const paymentForms = document.querySelectorAll('.payment-form');
+                
+                paymentTabs.forEach(tab => {
+                    tab.addEventListener('click', function() {
+                        const tabId = this.getAttribute('data-tab');
+                        
+                        // Update active tab
+                        paymentTabs.forEach(t => t.classList.remove('active'));
+                        this.classList.add('active');
+                        
+                        // Show corresponding form
+                        paymentForms.forEach(form => {
+                            form.classList.remove('active');
+                            if (form.id === tabId + '-form') {
+                                form.classList.add('active');
+                            }
+                        });
+                        
+                        // Update crypto details if needed
+                        if (tabId === 'crypto') {
+                            updateCryptoDetails();
+                        }
+                    });
+                });
+                
+                // Crypto option selection
+                const cryptoOptions = document.querySelectorAll('.crypto-option');
+                cryptoOptions.forEach(option => {
+                    option.addEventListener('click', function() {
+                        cryptoOptions.forEach(opt => opt.classList.remove('active'));
+                        this.classList.add('active');
+                        updateCryptoDetails();
+                    });
+                });
+                
+                // Format card number input
+                const cardNumberInput = document.getElementById('card-number');
+                cardNumberInput.addEventListener('input', function(e) {
+                    let value = e.target.value.replace(/\s+/g, '').replace(/[^0-9]/gi, '');
+                    let formatted = '';
+                    
+                    for (let i = 0; i < value.length; i++) {
+                        if (i > 0 && i % 4 === 0) {
+                            formatted += ' ';
+                        }
+                        formatted += value[i];
+                    }
+                    
+                    e.target.value = formatted.substring(0, 19);
+                });
+                
+                // Format expiry date input
+                const expiryInput = document.getElementById('expiry-date');
+                expiryInput.addEventListener('input', function(e) {
+                    let value = e.target.value.replace(/\s+/g, '').replace(/[^0-9]/gi, '');
+                    
+                    if (value.length >= 2) {
+                        value = value.substring(0, 2) + '/' + value.substring(2);
+                    }
+                    
+                    e.target.value = value.substring(0, 5);
+                });
+                
+                // Credit card form submission
+                creditCardForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Basic validation
+                    const cardNumber = document.getElementById('card-number').value.replace(/\s+/g, '');
+                    const expiry = document.getElementById('expiry-date').value;
+                    const cvv = document.getElementById('cvv').value;
+                    const cardName = document.getElementById('card-name').value;
+                    
+                    if (!cardNumber || cardNumber.length < 16) {
+                        showToast('Please enter a valid card number', 'error');
+                        return;
+                    }
+                    
+                    if (!expiry || !/^\d{2}\/\d{2}$/.test(expiry)) {
+                        showToast('Please enter a valid expiry date (MM/YY)', 'error');
+                        return;
+                    }
+                    
+                    if (!cvv || cvv.length < 3) {
+                        showToast('Please enter a valid CVV', 'error');
+                        return;
+                    }
+                    
+                    if (!cardName) {
+                        showToast('Please enter the name on card', 'error');
+                        return;
+                    }
+                    
+                    // Show loading
+                    showLoading();
+                    
+                    // Simulate payment processing
+                    setTimeout(() => {
+                        hideLoading();
+                        checkoutModal.classList.remove('active');
+                        showSuccessModal('Your credit card payment has been successfully processed. Your gold bar will be shipped via DHL Air within 24 hours.');
+                    }, 2000);
+                });
+                
+                // Bank transfer submission
+                bankTransferBtn.addEventListener('click', function() {
+                    // Show loading
+                    showLoading();
+                    
+                    // Simulate processing
+                    setTimeout(() => {
+                        hideLoading();
+                        checkoutModal.classList.remove('active');
+                        showSuccessModal('Your bank transfer has been confirmed. We will process your order once the funds are received (usually 1-3 business days).');
+                    }, 1500);
+                });
+                
+                // Crypto submission
+                cryptoSubmitBtn.addEventListener('click', function() {
+                    // Show loading
+                    showLoading();
+                    
+                    // Simulate processing
+                    setTimeout(() => {
+                        hideLoading();
+                        checkoutModal.classList.remove('active');
+                        showSuccessModal('Your cryptocurrency payment has been recorded. Your order will be processed once we receive 3 blockchain confirmations (typically within 30 minutes).');
+                    }, 1500);
+                });
+                
+                // Close success modal
+                successContinue.addEventListener('click', function() {
+                    successModal.classList.remove('active');
+                    document.body.style.overflow = 'auto';
+                });
+            }
+            
+            // ==================== PACKAGE TRACKING ====================
+            function initializeTracking() {
+                const trackBtn = document.getElementById('track-btn');
+                const trackingInput = document.getElementById('tracking-number');
+                const trackingResult = document.getElementById('tracking-result');
+                
+                trackBtn.addEventListener('click', function() {
+                    const trackingNumber = trackingInput.value.trim();
+                    
+                    if (!trackingNumber) {
+                        showToast('Please enter a tracking number', 'error');
+                        trackingInput.focus();
+                        return;
+                    }
+                    
+                    // Show loading
+                    showLoading();
+                    
+                    // Simulate API call
+                    setTimeout(() => {
+                        hideLoading();
+                        
+                        // Show tracking result
+                        trackingResult.classList.add('active');
+                        
+                        // Generate tracking data
+                        const trackingData = generateTrackingData(trackingNumber);
+                        
+                        // Update tracking display
+                        updateTrackingDisplay(trackingData);
+                        
+                        // Scroll to result
+                        trackingResult.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                        
+                        // Show success toast
+                        showToast('Tracking information retrieved successfully', 'success');
+                    }, 1500);
+                });
+                
+                // Allow Enter key to trigger tracking
+                trackingInput.addEventListener('keypress', function(e) {
+                    if (e.key === 'Enter') {
+                        trackBtn.click();
+                    }
+                });
+            }
+            
+            // ==================== NEWSLETTER SUBSCRIPTION ====================
+            function initializeNewsletter() {
+                const newsletterEmail = document.getElementById('newsletter-email');
+                const subscribeBtn = document.querySelector('.footer-column .cta-button');
+                
+                subscribeBtn.addEventListener('click', function() {
+                    const email = newsletterEmail.value.trim();
+                    
+                    if (!email || !isValidEmail(email)) {
+                        showToast('Please enter a valid email address', 'error');
+                        newsletterEmail.focus();
+                        return;
+                    }
+                    
+                    // Show loading
+                    showLoading();
+                    
+                    // Simulate subscription
+                    setTimeout(() => {
+                        hideLoading();
+                        newsletterEmail.value = '';
+                        showToast('Successfully subscribed to Diplomat Direct updates!', 'success');
+                    }, 1000);
+                });
+            }
+            
+            // ==================== COPY BUTTONS ====================
+            function initializeCopyButtons() {
+                document.querySelectorAll('.copy-btn').forEach(button => {
+                    button.addEventListener('click', function() {
+                        const textToCopy = this.getAttribute('data-copy');
+                        
+                        navigator.clipboard.writeText(textToCopy).then(() => {
+                            const originalText = this.innerHTML;
+                            this.innerHTML = '<i class="fas fa-check"></i> Copied!';
+                            this.style.background = 'linear-gradient(135deg, var(--success), #2F855A)';
+                            
+                            setTimeout(() => {
+                                this.innerHTML = originalText;
+                                this.style.background = 'linear-gradient(to right, var(--rich-gold), var(--deep-gold))';
+                            }, 2000);
+                            
+                            showToast('Copied to clipboard', 'success');
+                        });
+                    });
+                });
+            }
+            
+            // ==================== HELPER FUNCTIONS ====================
+            function updateCheckoutDetails(product, weight, price) {
+                const shipping = 49.99;
+                const insurance = 29.99;
+                const total = price + shipping + insurance;
+                const orderId = 'DD-ORD-' + Math.floor(100000 + Math.random() * 900000);
+                const trackingNumber = 'DD-' + Math.floor(100000000 + Math.random() * 900000000) + '-GL';
+                
+                // Update product details
+                document.getElementById('checkout-product-name').textContent = product;
+                document.getElementById('checkout-product-weight').textContent = weight;
+                document.getElementById('checkout-product-price').textContent = '$' + price.toLocaleString('en-US', {minimumFractionDigits: 2});
+                
+                // Update summary
+                document.getElementById('summary-subtotal').textContent = '$' + price.toLocaleString('en-US', {minimumFractionDigits: 2});
+                document.getElementById('summary-shipping').textContent = '$' + shipping.toLocaleString('en-US', {minimumFractionDigits: 2});
+                document.getElementById('summary-insurance').textContent = '$' + insurance.toLocaleString('en-US', {minimumFractionDigits: 2});
+                document.getElementById('summary-total').textContent = '$' + total.toLocaleString('en-US', {minimumFractionDigits: 2});
+                document.getElementById('credit-card-amount').textContent = total.toLocaleString('en-US', {minimumFractionDigits: 2});
+                
+                // Update bank transfer details
+                document.getElementById('transfer-reference').textContent = orderId;
+                document.getElementById('transfer-amount').textContent = '$' + total.toLocaleString('en-US', {minimumFractionDigits: 2}) + ' USD';
+                
+                // Update copy buttons
+                document.querySelector('[data-copy="2127.48"]').setAttribute('data-copy', total.toFixed(2));
+                
+                // Update success modal
+                document.getElementById('success-order-id').textContent = orderId;
+                document.getElementById('generated-tracking').textContent = trackingNumber;
+                
+                // Update crypto details
+                updateCryptoDetails();
+            }
+            
+            function updateCryptoDetails() {
+                const activeCrypto = document.querySelector('.crypto-option.active').getAttribute('data-crypto');
+                const totalElement = document.getElementById('summary-total');
+                const total = parseFloat(totalElement.textContent.replace(/[^0-9.]/g, ''));
+                
+                // Crypto wallet addresses
+                const addresses = {
+                    bitcoin: CONFIG.BITCOIN_ADDRESS,
+                    ethereum: '0x71C7656EC7ab88b098defB751B7401B5f6d8976F',
+                    usdt: '0xdAC17F958D2ee523a2206206994597C13D831ec7',
+                    usdc: '0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48'
+                };
+                
+                // Calculate crypto amounts based on current prices
+                const btcPrice = 45000;
+                const ethPrice = 2500;
+                
+                let amountText = '';
+                let cryptoTitle = '';
+                let cryptoNetwork = '';
+                let amountValue = '';
+                
+                switch(activeCrypto) {
+                    case 'bitcoin':
+                        amountValue = (total / btcPrice).toFixed(4);
+                        amountText = amountValue + ' BTC';
+                        cryptoTitle = 'Bitcoin (BTC) Payment';
+                        cryptoNetwork = 'Bitcoin Network';
+                        break;
+                    case 'ethereum':
+                        amountValue = (total / ethPrice).toFixed(4);
+                        amountText = amountValue + ' ETH';
+                        cryptoTitle = 'Ethereum (ETH) Payment';
+                        cryptoNetwork = 'Ethereum Network (ERC-20)';
+                        break;
+                    case 'usdt':
+                        amountValue = total.toFixed(2);
+                        amountText = amountValue + ' USDT';
+                        cryptoTitle = 'USDT (ERC-20) Payment';
+                        cryptoNetwork = 'Ethereum Network (ERC-20)';
+                        break;
+                    case 'usdc':
+                        amountValue = total.toFixed(2);
+                        amountText = amountValue + ' USDC';
+                        cryptoTitle = 'USDC Payment';
+                        cryptoNetwork = 'Ethereum Network (ERC-20)';
+                        break;
+                }
+                
+                // Update display
+                document.getElementById('crypto-title').textContent = cryptoTitle;
+                document.getElementById('crypto-address').textContent = addresses[activeCrypto];
+                document.getElementById('crypto-amount').textContent = amountText;
+                document.getElementById('crypto-network').textContent = cryptoNetwork;
+                
+                // Update copy buttons
+                document.querySelector('#crypto-details .copy-btn[data-copy]').setAttribute('data-copy', addresses[activeCrypto]);
+                document.getElementById('copy-crypto-amount').setAttribute('data-copy', amountValue);
+                
+                // Update QR code icon
+                const qrCodeIcon = document.querySelector('.qr-code i');
+                if (activeCrypto === 'bitcoin') {
+                    qrCodeIcon.className = 'fab fa-bitcoin';
+                    qrCodeIcon.style.color = '#F7931A';
+                    document.querySelector('.qr-code').style.borderColor = 'rgba(247, 147, 26, 0.3)';
+                } else if (activeCrypto === 'ethereum') {
+                    qrCodeIcon.className = 'fab fa-ethereum';
+                    qrCodeIcon.style.color = '#627EEA';
+                    document.querySelector('.qr-code').style.borderColor = 'rgba(98, 126, 234, 0.3)';
+                } else {
+                    qrCodeIcon.className = 'fas fa-coins';
+                    qrCodeIcon.style.color = '#26A17B';
+                    document.querySelector('.qr-code').style.borderColor = 'rgba(38, 161, 123, 0.3)';
+                }
+            }
+            
+            function generateTrackingData(trackingNumber) {
+                const statuses = [
+                    { status: 'Order Processed', location: 'Zurich, Switzerland', date: '2 days ago', completed: true },
+                    { status: 'Package Received', location: 'DHL Facility, Zurich', date: 'Yesterday', completed: true },
+                    { status: 'In Transit', location: 'Frankfurt, Germany', date: 'Today', completed: false, active: true },
+                    { status: 'Customs Clearance', location: 'Destination Country', date: 'Tomorrow', completed: false },
+                    { status: 'Out for Delivery', location: 'Local Area', date: '2 days', completed: false },
+                    { status: 'Delivered', location: 'Your Address', date: '3-5 days', completed: false }
+                ];
+                
+                const destinations = ['New York, USA', 'London, UK', 'Dubai, UAE', 'Singapore', 'Tokyo, Japan'];
+                const currentStatus = ['IN TRANSIT', 'CUSTOMS CLEARANCE', 'PROCESSING', 'OUT FOR DELIVERY'];
+                
+                return {
+                    trackingNumber: trackingNumber,
+                    status: currentStatus[Math.floor(Math.random() * currentStatus.length)],
+                    destination: destinations[Math.floor(Math.random() * destinations.length)],
+                    estimatedDelivery: new Date(Date.now() + 3 * 24 * 60 * 60 * 1000).toLocaleDateString('en-US', { 
+                        weekday: 'long', 
+                        year: 'numeric', 
+                        month: 'long', 
+                        day: 'numeric' 
+                    }),
+                    currentLocation: 'Frankfurt, Germany',
+                    lastUpdate: new Date().toLocaleTimeString('en-US', { 
+                        hour: '2-digit', 
+                        minute: '2-digit',
+                        hour12: false 
+                    }) + ' GMT',
+                    steps: statuses
+                };
+            }
+            
+            function updateTrackingDisplay(data) {
+                // Update main status
+                document.getElementById('status-badge').textContent = data.status;
+                document.getElementById('delivery-date').textContent = data.estimatedDelivery;
+                document.getElementById('current-location').textContent = data.currentLocation;
+                document.getElementById('destination').textContent = data.destination;
+                document.getElementById('last-update').textContent = data.lastUpdate;
+                
+                // Update tracking steps
+                const trackingSteps = document.getElementById('tracking-steps');
+                trackingSteps.innerHTML = '';
+                
+                data.steps.forEach((step, index) => {
+                    const stepElement = document.createElement('div');
+                    stepElement.className = 'tracking-step';
+                    
+                    if (step.completed) {
+                        stepElement.classList.add('completed');
+                    } else if (step.active) {
+                        stepElement.classList.add('active');
+                    }
+                    
+                    stepElement.innerHTML = `
+                        <div class="step-icon ${step.completed ? 'completed' : step.active ? 'active' : ''}">
+                            <i class="fas fa-${getStepIcon(index)}"></i>
+                        </div>
+                        <div class="step-details">
+                            <h4>${step.status}</h4>
+                            <p>${step.location}</p>
+                            <p class="date">${step.date}</p>
+                        </div>
+                    `;
+                    
+                    trackingSteps.appendChild(stepElement);
+                });
+            }
+            
+            function getStepIcon(index) {
+                const icons = ['clipboard-check', 'warehouse', 'plane', 'passport', 'truck', 'home'];
+                return icons[index] || 'circle';
+            }
+            
+            function showSuccessModal(message) {
+                document.getElementById('success-message').textContent = message;
+                document.getElementById('successModal').classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+            
+            function isValidEmail(email) {
+                const re = /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
+                return re.test(String(email).toLowerCase());
+            }
+            
+            // ==================== INITIALIZE CRYPTO DETAILS ====================
+            updateCryptoDetails();
+            
+            // ==================== WELCOME MESSAGE ====================
+            setTimeout(() => {
+                showToast('Welcome to Diplomat Direct - Premium Gold Trading', 'success', 3000);
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
